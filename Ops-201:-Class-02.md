@@ -1,0 +1,3 @@
+The first reading gives an overview of how to use GitHub and the different functions that are provided. We have some knowledge of this from Ops 102, but I feel that this will be used a lot when it comes to our group projects. Github is great for documenting which we do a lot of in this ops class. 
+The second reading is giving an overview on VS Code. it also gives a lot of introductory videos that show how to edit or run codes in VS code, how to use extensions, debugging in VS code, and productivity tips to help become expert with vs code. 
+It also show different privacy setting which show you steps on how to disable different functions. 
